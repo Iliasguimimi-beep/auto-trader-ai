@@ -1,7 +1,25 @@
 {
   "cash": 100.0,
   "positions": {},
-  "orders": {},
+  "orders": {
+    "AMZN": {
+      "signal_date": "2026-12-23",
+      "created_at": "2026-12-23T22:52:53.018752+00:00",
+      "side": "BUY",
+      "reason": "SMA+MACD+RSI"
+    },
+    "AIR.PA": {
+      "signal_date": "2026-12-23",
+      "created_at": "2026-12-23T22:52:53.018752+00:00",
+      "side": "BUY",
+      "reason": "SMA+MACD+RSI"
+    }
+  },
   "trades": [],
-  "equity_history": []
+  "equity_history": [
+    {
+      "date": "2026-12-23",
+      "equity": 100.0
+    }
+  ]
 }
