@@ -1,21 +1,62 @@
 {
-  "cash": 100.0,
-  "positions": {},
-  "orders": {
+  "cash": 50.0219,
+  "positions": {
     "AMZN": {
-      "signal_date": "2026-12-23",
-      "created_at": "2026-12-23T22:52:53.018752+00:00",
-      "side": "BUY",
-      "reason": "SMA+MACD+RSI"
+      "quantity": 0.09694163065971877,
+      "entry_price": 274.96740156555177,
+      "entry_date": "2026-12-24",
+      "stop": 261.21903148727415,
+      "take_profit": 302.46414172210694,
+      "cost_eur": 25.0,
+      "last_value_eur": 24.843877395030315,
+      "last_checked": "2026-12-24",
+      "splits": []
     },
     "AIR.PA": {
-      "signal_date": "2026-12-23",
-      "created_at": "2026-12-23T22:52:53.018752+00:00",
-      "side": "BUY",
-      "reason": "SMA+MACD+RSI"
+      "quantity": 0.11820214016214645,
+      "entry_price": 211.10549999999998,
+      "entry_date": "2026-12-24",
+      "stop": 200.55022499999998,
+      "take_profit": 232.21605,
+      "cost_eur": 24.9781,
+      "last_value_eur": 24.84608950135888,
+      "last_checked": "2026-12-24",
+      "splits": []
     }
   },
-  "trades": [],
+  "orders": {},
+  "trades": [
+    {
+      "id": "AMZN:BUY:2026-12-24",
+      "date": "2026-12-24",
+      "ticker": "AMZN",
+      "side": "BUY",
+      "quantity": 0.09694163,
+      "price": 274.9674,
+      "currency": "USD",
+      "eurusd": 1.06998,
+      "amount_eur": 25.0,
+      "fee_eur": 0.0875,
+      "pnl_eur": "",
+      "cash_after": 75.0,
+      "reason": "SMA+MACD+RSI"
+    },
+    {
+      "id": "AIR.PA:BUY:2026-12-24",
+      "date": "2026-12-24",
+      "ticker": "AIR.PA",
+      "side": "BUY",
+      "quantity": 0.11820214,
+      "price": 211.1055,
+      "currency": "EUR",
+      "eurusd": "",
+      "amount_eur": 24.9781,
+      "fee_eur": 0.025,
+      "pnl_eur": "",
+      "cash_after": 50.0219,
+      "reason": "SMA+MACD+RSI"
+    }
+  ],
   "equity_history": [
     {
       "date": "2026-12-23",
@@ -23,7 +64,7 @@
     },
     {
       "date": "2026-12-24",
-      "equity": 100.0
+      "equity": 99.7119
     }
   ]
 }

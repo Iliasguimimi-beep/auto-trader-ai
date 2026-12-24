@@ -1,1 +1,3 @@
 id,date,ticker,side,quantity,price,currency,eurusd,amount_eur,fee_eur,pnl_eur,cash_after,reason
+AMZN:BUY:2026-12-24,2026-12-24,AMZN,BUY,0.09694163,274.9674,USD,1.06998,25.0,0.0875,,75.0,SMA+MACD+RSI
+AIR.PA:BUY:2026-12-24,2026-12-24,AIR.PA,BUY,0.11820214,211.1055,EUR,,24.9781,0.025,,50.0219,SMA+MACD+RSI
