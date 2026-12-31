@@ -8,8 +8,8 @@
       "stop": 261.21903148727415,
       "take_profit": 302.46414172210694,
       "cost_eur": 25.0,
-      "last_value_eur": 24.855785208367067,
-      "last_checked": "2026-12-30",
+      "last_value_eur": 24.8359594682742,
+      "last_checked": "2026-12-31",
       "splits": []
     },
     "AIR.PA": {
@@ -19,8 +19,8 @@
       "stop": 200.55022499999998,
       "take_profit": 232.21605,
       "cost_eur": 24.9781,
-      "last_value_eur": 24.769258831702093,
-      "last_checked": "2026-12-30",
+      "last_value_eur": 24.757437896237267,
+      "last_checked": "2026-12-31",
       "splits": []
     }
   },
@@ -88,7 +88,7 @@
     },
     {
       "date": "2026-12-31",
-      "equity": 99.6469
+      "equity": 99.6153
     }
   ]
 }
